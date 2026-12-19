@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  font-family: "Avenir Next", Avenir, -apple-system, "Helvetica Neue", sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #1d2733;
+  background: #f4f7fb;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font-size: 2.2em; font-weight: 600; margin: 0 0 4px; }
+h2 { font-size: 1.3em; font-weight: 600; margin-top: 2em; }
+h3 { font-size: 1.05em; font-weight: 600; margin-bottom: 0.2em; }
+.tagline, .meta { color: #5b6878; margin-top: 0; }
+.back { margin: 0 0 24px; }
+a { color: #2a6fdb; }
+li { margin-bottom: 0.5em; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e6ecf3; background: #11161d; }
+  .tagline, .meta { color: #9aa7b6; }
+  a { color: #6ea2ff; }
+}
